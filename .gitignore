@@ -1,0 +1,24 @@
+# Projets / config d'IDE (DBeaver, VS Code, JetBrains)
+.dbeaver/
+.project
+.settings/
+.vscode/
+.idea/
+
+# Exports, sauvegardes et documents de travail
+*.bak
+*.dump
+*.backup
+*.log
+*.docx
+*.pptx
+~$*
+
+# Secrets de connexion
+.env
+.pgpass
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
